@@ -43,6 +43,7 @@ export default tseslint.config([
       ],
       indent: ["error", 2],
       curly: ["error", "multi-line"],
+      "@typescript-eslint/no-empty-object-type": "off",
     },
   },
 ]);
